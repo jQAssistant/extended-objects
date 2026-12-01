@@ -20,7 +20,7 @@ jobs:
   build:
     uses: jqassistant-tooling/jqassistant-github-actions/.github/workflows/ci.yml@main
     with:
-      java_test_versions: '[17, 25]' # use versions supported by last Spring version
+      java_min_version: '17' # use versions supported by last Spring version
       sonar_organization: 'jqassistant'
       sonar_project_key: 'jqassistant_extended-objects'
     secrets:
