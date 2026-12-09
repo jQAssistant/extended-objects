@@ -13,7 +13,7 @@ import com.buschmais.xo.test.AbstractXOManagerIT;
  */
 public enum Neo4jDatabase implements AbstractXOManagerIT.Database {
 
-    MEMORY("memory:///") {
+    MEMORY("memory:target/it") {
         @Override
         public Class<?> getProvider() {
             return EmbeddedNeo4jXOProvider.class;
